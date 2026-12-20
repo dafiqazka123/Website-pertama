@@ -1,7 +1,7 @@
 const firebaseConfig = {
   apiKey: "AIzaSyBFoHd1TyIzU-1KW_kTUCQiJe4K0mSzzBg",
-  authDomain: "https://firebaseapp.com",
-  databaseURL: "https://firebasedatabase.app",
+  authDomain: "asrama-mtsn1-pasuruan.firebaseapp.com",
+  databaseURL: "https://asrama-mtsn1-pasuruan-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "asrama-mtsn1-pasuruan",
   storageBucket: "asrama-mtsn1-pasuruan.firebasestorage.app",
   messagingSenderId: "358074049433",
