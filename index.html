@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portal Asrama Siswa MTsN 1 Pasuruan</title>
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+
+<body>
+
+  <section id="publicHome" class="public-home">
+    <div class="public-topline">
+      <div class="public-brand">
+        <div class="public-logo">🏫</div>
+        <div><strong>ASRAMA SISWA</strong><small>MTsN 1 PASURUAN</small></div>
+      </div>
+      <button class="public-login-btn" id="publicLogin">Masuk Portal <span>→</span></button>
+    </div>
+    <nav class="public-nav">
+      <a href="#beranda">Beranda</a><a href="#prestasi-publik">Prestasi</a>
+      <a href="#acara-publik">Rangkaian Acara</a><a href="#kegiatan-publik">Kegiatan</a>
+      <a href="#pengumuman-publik">Pengumuman</a><a href="#struktur">Struktur Organisasi</a>
+    </nav>
+    <header class="public-hero" id="beranda">
+      <div class="hero-content">
+        <span class="hero-kicker">PORTAL INFORMASI RESMI ASRAMA</span>
+        <h1>Membangun Generasi<br><em>Berakhlak & Berprestasi</em></h1>
+        <p>Media informasi, kegiatan, dan komunikasi Asrama Siswa MTsN 1 Pasuruan.</p>
+        <a class="hero-cta" href="#prestasi-publik">Lihat Prestasi Santri <span>→</span></a>
+      </div>
+      <div class="hero-decoration">
+        <div class="hero-orbit">✦</div>
+        <div class="hero-mosque">۞</div><span>DISIPLIN · RELIGIUS · MANDIRI</span>
+      </div>
+    </header>
+    <div class="public-stats" id="publicStats"></div>
+    <main class="public-main">
+      <section class="public-section achievements-section" id="prestasi-publik">
+        <div class="section-heading">
+          <div><span class="section-kicker">PENGHARGAAN</span>
+            <h2>Prestasi &amp; Penghargaan Santri</h2>
+            <p>Apresiasi bagi santri yang berprestasi dan menjadi teladan di asrama.</p>
+          </div><span class="section-index">01 / PRESTASI</span>
+        </div>
+        <div id="publicAchievements" class="achievement-grid"></div>
+      </section>
+      <section class="public-section events-section" id="acara-publik">
+        <div class="section-heading">
+          <div><span class="section-kicker">RANGKAIAN ACARA</span>
+            <h2>Acara &amp; Berita Asrama</h2>
+            <p>Dokumentasi dan kabar terbaru dari kegiatan Asrama Siswa.</p>
+          </div><span class="section-index">02 / ACARA</span>
+        </div>
+        <div id="publicEvents" class="event-grid"></div>
+      </section>
+      <section class="public-section" id="kegiatan-publik">
+        <div class="section-heading">
+          <div><span class="section-kicker">AKTIVITAS HARIAN</span>
+            <h2>Kegiatan Asrama</h2>
+            <p>Jadwal harian asrama yang membentuk kedisiplinan dan kemandirian.</p>
+          </div><span class="section-index">03 / KEGIATAN</span>
+        </div>
+        <div class="activity-strip" id="publicSchedule"></div>
+      </section>
+      <section class="public-section announcements-section" id="pengumuman-publik">
+        <div class="section-heading">
+          <div><span class="section-kicker">INFORMASI TERBARU</span>
+            <h2>Pengumuman</h2>
+            <p>Informasi terbaru dari pengelola Asrama Siswa.</p>
+          </div><span class="section-index">05 / INFORMASI</span>
+        </div>
+        <div id="publicAnnouncements" class="public-announcement-grid"></div>
+      </section>
+      <section class="public-section structure-section" id="struktur">
+        <div class="section-heading">
+          <div><span class="section-kicker">KEPENGURUSAN</span>
+            <h2>Struktur Organisasi Santri</h2>
+            <p>Susunan pengurus dan bidang kegiatan Asrama Siswa.</p>
+          </div><span class="section-index">05 / ORGANISASI</span>
+        </div>
+        <div id="publicOrganization" class="org-chart"></div>
+      </section>
+      <section class="public-section" id="bidang">
+        <div class="section-heading">
+          <div><span class="section-kicker">BIDANG KERJA</span>
+            <h2>Bidang Asrama</h2>
+            <p>Setiap bidang berperan dalam mendukung kehidupan dan kegiatan santri.</p>
+          </div><span class="section-index">06 / BIDANG</span>
+        </div>
+        <div class="division-grid">
+          <article class="division-card division-humas">
+            <div class="division-icon">✉</div><span class="division-number">BIDANG 01</span>
+            <h3>Humas</h3>
+            <p>Menjalin komunikasi dan menyampaikan informasi antara pengurus, santri, wali santri, serta pihak terkait.
+            </p>
+          </article>
+          <article class="division-card division-religion">
+            <div class="division-icon">۞</div><span class="division-number">BIDANG 02</span>
+            <h3>Keperibadatan</h3>
+            <p>Mendukung pembiasaan ibadah, kegiatan keagamaan, dan pembinaan karakter religius santri.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="public-footer">
+      <div class="public-brand">
+        <div class="public-logo">🏫</div>
+        <div><strong>ASRAMA SISWA</strong><small>MTsN 1 PASURUAN</small></div>
+      </div>
+      <p>Portal informasi Asrama Siswa MTsN 1 Pasuruan.</p><small>© 2026 Asrama Siswa MTsN 1 Pasuruan</small>
+    </footer>
+  </section>
+
+  <section class="login-wrap hidden" id="loginScreen">
+    <div class="login-card">
+      <div class="crest">🏫</div>
+      <h1>Portal Asrama Siswa</h1>
+      <p class="muted">MTsN 1 Pasuruan · Silakan masuk menggunakan akun Anda.</p>
+      <form id="loginForm">
+        <div class="field"><label>Masuk sebagai</label><select id="role">
+            <option value="wali">Wali Santri</option>
+            <option value="admin">Administrator</option>
+          </select></div>
+        <div class="field"><label>Username</label><input id="username" autocomplete="username"
+            placeholder="Masukkan username" required></div>
+        <div class="field"><label>Password</label><input id="password" type="password" autocomplete="current-password"
+            placeholder="Masukkan password" required></div>
+        <div id="loginError" class="error hidden" role="alert"></div><button class="btn wide" type="submit"
+          id="loginButton" onclick="loginNow(event)">Masuk ke Portal</button>
+      </form>
+      <div class="register-box"><b>Belum memiliki akun?</b>
+        <p class="muted">Daftarkan akun wali santri untuk mengajukan akses portal.</p><button class="linkbtn"
+          id="openRegister">Daftar ke Asrama Siswa MTsN 1 PASURUAN →</button>
+      </div>
+    </div>
+  </section>
+  <section class="login-wrap hidden" id="registerScreen">
+    <div class="login-card">
+      <div class="crest">📝</div>
+      <h1>Daftar Wali Santri</h1>
+      <p class="muted">Buat akun dan isi informasi santri. Pendaftaran demo tersimpan pada browser ini.</p>
+      <form id="registerForm">
+        <div class="field"><label>Nama wali santri</label><input name="guardian" required
+            placeholder="Nama lengkap wali"></div>
+        <div class="field"><label>Nama santri</label><input name="child" required placeholder="Nama lengkap anak"></div>
+        <div class="field"><label>Kelas santri</label><input name="className" required placeholder="Contoh: VIII A">
+        </div>
+        <div class="field"><label>Username baru</label><input name="username" required minlength="4"
+            placeholder="Minimal 4 karakter"></div>
+        <div class="field"><label>Password baru</label><input name="password" type="password" required minlength="6"
+            placeholder="Minimal 6 karakter"></div>
+        <div id="registerError" class="error hidden"></div><button class="btn wide" type="submit">Kirim
+          Pendaftaran</button>
+      </form><button class="linkbtn" id="backLogin">← Kembali ke halaman masuk</button>
+      <div class="notice">Untuk penggunaan resmi, pendaftaran perlu diverifikasi administrator sebelum akun diaktifkan.
+        Versi demo ini belum mengirim data ke pihak sekolah.</div>
+    </div>
+  </section>
+  <div class="app hidden" id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">🏫</div>
+        <div><strong>ASRAMA SISWA</strong><small>MTsN 1 PASURUAN</small></div>
+      </div>
+      <div class="nav-label">MENU PORTAL</div>
+      <nav class="nav" id="nav"></nav>
+      <div class="sidefoot">Portal Asrama Siswa<br>MTsN 1 Pasuruan · 2026</div>
+    </aside>
+    <main>
+      <div class="top">
+        <div>
+          <div class="eyebrow">PORTAL ASRAMA SISWA</div>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <div class="profile">
+          <div class="avatar" id="avatar">A</div>
+          <div><b id="displayName">Administrator</b><small id="roleName">Administrator</small></div><button
+            class="btn secondary" id="logout">Keluar</button>
+        </div>
+      </div>
+      <section class="page active" id="dashboard">
+        <div class="hero">
+          <h2 id="welcomeTitle">Selamat datang!</h2>
+          <p id="welcomeText"></p>
+        </div>
+        <div id="adminDash">
+          <div id="verifyAlert" class="verify-alert hidden"></div>
+          <div class="stats">
+            <div class="stat"><label>Total akun wali</label><strong id="statWali">1</strong></div>
+            <div class="stat"><label>Pengumuman</label><strong id="statNews">2</strong></div>
+            <div class="stat"><label>Jadwal kegiatan</label><strong id="statSchedule">4</strong></div>
+            <div class="stat"><label>Data santri</label><strong id="statKids">1</strong></div>
+          </div>
+          <div class="grid">
+            <div class="panel">
+              <h3>Pengumuman terbaru</h3>
+              <form id="quickAnnouncementForm" class="quick-announce">
+                <input name="text" placeholder="Tulis pengumuman baru lalu tekan Tambah..." required maxlength="300"
+                  aria-label="Pengumuman baru">
+                <button class="btn" type="submit">+ Tambah</button>
+              </form>
+              <div id="quickAnnouncementMsg"></div>
+              <div id="adminNews"></div>
+            </div>
+            <div class="panel">
+              <h3>Pengelolaan portal</h3>
+              <p class="muted">Administrator dapat mengelola akun wali, data santri, informasi Madin, kesehatan,
+                pengumuman, dan dashboard.</p><button class="btn" onclick="showPage('accounts')">Kelola Akun
+                Wali</button>
+            </div>
+          </div>
+        </div>
+        <div id="parentDash" class="hidden">
+          <div class="cards">
+            <div class="mini"><small>Nama santri</small><strong id="pChild"></strong></div>
+            <div class="mini"><small>Kelas</small><strong id="pClass"></strong></div>
+            <div class="mini"><small>Status asrama</small><strong id="pStatus"></strong></div>
+          </div>
+          <div class="grid" style="margin-top:14px">
+            <div class="panel">
+              <h3>Informasi Madin</h3>
+              <div id="pMadin"></div>
+            </div>
+            <div class="panel">
+              <h3>Informasi kesehatan</h3>
+              <div id="pHealth"></div>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>Pengumuman</h3>
+            <div id="pNews"></div>
+          </div>
+        </div>
+      </section>
+      <section class="page" id="accounts">
+        <div class="content">
+          <h2>Kelola Akun Wali Santri</h2>
+          <p class="muted">Administrator dapat membuat akun baru serta mengubah username dan password akun wali santri.
+          </p>
+          <form id="accountForm" class="form-grid">
+            <div class="field"><label>Nama wali</label><input name="guardian" required></div>
+            <div class="field"><label>Nama santri</label><input name="child" required></div>
+            <div class="field"><label>Kelas</label><input name="className" required></div>
+            <div class="field"><label>Username</label><input name="username" required minlength="4"></div>
+            <div class="field"><label>Password</label><input name="password" required minlength="6"></div>
+            <div class="field full"><button class="btn">Buat Akun Wali Santri</button></div>
+          </form>
+          <div id="accountMsg"></div>
+          <h3 style="font-size:14px;margin:22px 0 8px">Daftar akun wali</h3>
+          <div class="table-wrap" id="accountTable"></div>
+          <div class="notice">Jangan gunakan password yang sama dengan akun pribadi. Akun administrator utama tidak
+            dapat dihapus dari halaman ini.</div>
+        </div>
+      </section>
+      <section class="page" id="verify">
+        <div class="content">
+          <h2>Verifikasi Akun Wali Santri</h2>
+          <p class="muted">Pendaftaran wali santri dari halaman masuk harus disetujui di sini sebelum akun dapat
+            digunakan untuk masuk ke portal.</p>
+          <div id="verifyMsg"></div>
+          <h3 class="sub-title">Menunggu verifikasi <span class="count-pill" id="pendingCount">0</span></h3>
+          <div id="verifyPending"></div>
+          <h3 class="sub-title">Pendaftaran ditolak</h3>
+          <div id="verifyRejected"></div>
+          <div class="notice">Periksa kecocokan nama wali, nama santri, dan kelas dengan data asrama sebelum
+            menyetujui. Akun yang ditolak tidak dapat masuk, tetapi dapat disetujui kembali kapan saja.</div>
+        </div>
+      </section>
+      <section class="page" id="achievements">
+        <div class="content">
+          <h2>Kelola Prestasi &amp; Penghargaan</h2>
+          <p class="muted">Tambah, ubah, atau hapus penghargaan yang tampil pada halaman utama pengunjung.</p>
+          <form id="achievementForm" class="form-grid">
+            <div class="field"><label>Nama penghargaan</label><input name="title" required maxlength="80"
+                placeholder="Contoh: Santri Teladan Bulan Ini"></div>
+            <div class="field"><label>Nama santri</label><input name="name" required maxlength="80"
+                placeholder="Nama lengkap santri"></div>
+            <div class="field"><label>Kategori</label><select name="category">
+                <option value="akhlak">Akhlak &amp; Teladan</option>
+                <option value="ibadah">Ibadah &amp; Hafalan</option>
+                <option value="akademik">Akademik</option>
+                <option value="kebersihan">Kebersihan &amp; Disiplin</option>
+                <option value="lomba">Lomba</option>
+              </select></div>
+            <div class="field"><label>Periode / keterangan</label><input name="period" maxlength="60"
+                placeholder="Contoh: Desember 2026"></div>
+            <div class="field full"><button class="btn" type="submit" id="achievementSubmit">Tambah Penghargaan</button> <button class="btn secondary hidden" type="button" id="achievementCancel">Batal Edit</button></div>
+          </form>
+          <div id="achievementMsg"></div>
+          <div id="achievementAdminList"></div>
+        </div>
+      </section>
+      <section class="page" id="events">
+        <div class="content">
+          <h2>Kelola Acara &amp; Berita</h2>
+          <p class="muted">Acara yang ditambahkan tampil sebagai kartu pada halaman utama pengunjung. Foto bersifat opsional
+            dan otomatis dikecilkan.</p>
+          <form id="eventForm" class="form-grid">
+            <div class="field full"><label>Judul acara</label><input name="title" required maxlength="120"
+                placeholder="Contoh: Pengajian Akbar Santri Asrama"></div>
+            <div class="field"><label>Tanggal</label><input name="date" type="date"></div>
+            <div class="field"><label>Label</label><input name="tag" maxlength="30" placeholder="Acara Asrama"></div>
+            <div class="field full"><label>Ringkasan</label><textarea name="desc" maxlength="400"
+                placeholder="Tulis ringkasan singkat acara..."></textarea></div>
+            <div class="field full"><label>Foto (opsional)</label><input name="photo" type="file" accept="image/*"></div>
+            <div class="field full hidden" id="eventRemovePhotoField"><label style="font-weight:500"><input type="checkbox" name="removePhoto" style="width:auto"> Hapus foto saat ini</label></div>
+            <div class="field full"><button class="btn" type="submit" id="eventSubmit">Tambah Acara</button> <button class="btn secondary hidden" type="button" id="eventCancel">Batal Edit</button></div>
+          </form>
+          <div id="eventMsg"></div>
+          <div id="eventAdminList"></div>
+        </div>
+      </section>
+      <section class="page" id="kelola">
+        <div class="content">
+          <h2>Pengaturan Dashboard</h2>
+          <p class="muted">Ubah judul, sambutan, dan pengumuman yang dilihat pengguna portal.</p>
+          <form id="dashForm" class="form-grid">
+            <div class="field full"><label>Judul sambutan</label><input name="welcomeTitle" required></div>
+            <div class="field full"><label>Deskripsi</label><textarea name="welcomeText"></textarea></div>
+            <div class="field full"><label>Tambah pengumuman</label><input name="news"></div>
+            <div class="field full"><button class="btn">Simpan Perubahan</button></div>
+          </form>
+          <div id="dashMsg"></div>
+        </div>
+      </section>
+      <section class="page" id="adminAccount">
+        <div class="content">
+          <h2>Pengaturan Akun Administrator</h2>
+          <p class="muted">Ganti username dan password untuk masuk sebagai administrator.</p>
+          <form id="adminAccountForm" class="form-grid">
+            <div class="field full"><label>Password saat ini</label><input name="currentPassword" type="password"
+                required autocomplete="current-password"></div>
+            <div class="field full"><label>Username baru</label><input name="newUsername" required minlength="4"
+                autocomplete="username"></div>
+            <div class="field"><label>Password baru (opsional)</label><input name="newPassword" type="password"
+                minlength="6" placeholder="Kosongkan jika tidak ingin mengganti" autocomplete="new-password"></div>
+            <div class="field"><label>Ulangi password baru</label><input name="confirmPassword" type="password"
+                minlength="6" placeholder="Isi jika mengganti password" autocomplete="new-password"></div>
+            <div class="field full"><button class="btn" type="submit">Simpan Username dan Password</button></div>
+          </form>
+          <div id="adminAccountMsg"></div>
+          <div class="notice">Setelah disimpan, gunakan username dan password baru pada login administrator berikutnya.
+            Simpan kredensial dengan aman.</div>
+        </div>
+      </section>
+      <section class="page" id="student">
+        <div class="content">
+          <h2>Data Santri</h2>
+          <p class="muted">Pilih akun wali untuk mengubah data santri yang terhubung.</p>
+          <div class="field"><label>Pilih akun wali</label><select id="studentAccount"></select></div>
+          <form id="studentForm" class="form-grid">
+            <div class="field"><label>Nama santri</label><input name="child" required></div>
+            <div class="field"><label>Kelas</label><input name="className" required></div>
+            <div class="field"><label>Status asrama</label><select name="status">
+                <option>Aktif</option>
+                <option>Izin</option>
+                <option>Nonaktif</option>
+              </select></div>
+            <div class="field full"><button class="btn">Simpan Data</button></div>
+          </form>
+          <div id="studentMsg"></div>
+        </div>
+      </section>
+      <section class="page" id="madin">
+        <div class="content">
+          <h2>Perkembangan Madin</h2>
+          <p class="muted" id="madinIntro">Informasi perkembangan Madin santri.</p>
+          <div id="madinAdminControls">
+            <div class="field"><label>Pilih akun wali</label><select id="madinAccount"></select></div>
+            <form id="madinForm" class="form-grid">
+              <div class="field"><label>Kelas/tingkat Madin</label><input name="level"></div>
+              <div class="field"><label>Kehadiran</label><select name="attendance">
+                  <option>Baik</option>
+                  <option>Cukup</option>
+                  <option>Perlu pembinaan</option>
+                </select></div>
+              <div class="field"><label>Perkembangan/nilai</label><input name="grade"></div>
+              <div class="field"><label>Catatan pengajar</label><input name="note"></div>
+              <div class="field full"><button class="btn">Simpan Informasi Madin</button></div>
+            </form>
+            <div id="madinMsg"></div>
+          </div>
+          <div id="madinReadOnly" class="hidden"></div>
+        </div>
+      </section>
+      <section class="page" id="health">
+        <div class="content">
+          <h2>Informasi Kesehatan</h2>
+          <p class="muted" id="healthIntro">Informasi kesehatan santri.</p>
+          <div id="healthAdminControls">
+            <div class="field"><label>Pilih akun wali</label><select id="healthAccount"></select></div>
+            <form id="healthForm" class="form-grid">
+              <div class="field"><label>Status umum</label><select name="status">
+                  <option>Baik</option>
+                  <option>Pemantauan</option>
+                  <option>Perlu tindak lanjut</option>
+                </select></div>
+              <div class="field"><label>Tanggal pembaruan</label><input name="date" type="date"></div>
+              <div class="field full"><label>Catatan singkat</label><textarea name="note"></textarea></div>
+              <div class="field full"><button class="btn">Simpan Informasi Kesehatan</button></div>
+            </form>
+            <div id="healthMsg"></div>
+          </div>
+          <div id="healthReadOnly" class="hidden"></div>
+          <div class="notice">Batasi data kesehatan pada informasi yang benar-benar diperlukan. Prototipe ini bukan
+            rekam medis dan belum memiliki keamanan server.</div>
+        </div>
+      </section>
+      <section class="page" id="schedule">
+        <div class="content">
+          <h2>Jadwal Kegiatan Asrama</h2>
+          <p class="muted" id="scheduleIntro">Informasi kegiatan harian asrama.</p>
+          <div id="scheduleAdminControls" class="hidden">
+            <form id="scheduleForm" class="form-grid">
+              <div class="field"><label>Waktu</label><input name="time" required placeholder="Contoh: 04.00"></div>
+              <div class="field"><label>Nama kegiatan</label><input name="activity" required
+                  placeholder="Contoh: Salat Subuh dan mengaji"></div>
+              <div class="field full"><button class="btn" type="submit">Tambah Kegiatan</button></div>
+            </form>
+            <div id="scheduleMsg"></div>
+            <p class="muted">Ubah waktu atau nama kegiatan langsung pada kolom di bawah, lalu tekan Simpan Perubahan.
+              Gunakan Hapus untuk menghapus kegiatan.</p>
+          </div>
+          <div class="table-wrap" id="scheduleTable"></div>
+          <div class="panel" style="margin-top:18px">
+            <h3>Riwayat Perubahan Kegiatan</h3>
+            <p class="muted">Riwayat pembaruan hanya ditampilkan kepada Administrator. Wali Santri melihat jadwal
+              terbaru tanpa log perubahan.</p>
+            <div id="scheduleHistory"></div>
+          </div>
+        </div>
+      </section>
+      <section class="page" id="organization">
+        <div class="content">
+          <h2>Kelola Struktur Organisasi</h2>
+          <p class="muted">Ubah nama pengurus dan penanggung jawab bidang. Kosongkan nama jika belum ditentukan.</p>
+          <form id="organizationForm" class="form-grid">
+            <div class="field"><label>Pengasuh Asrama</label><input name="caretaker" placeholder="Nama pengasuh"></div>
+            <div class="field"><label>Pembina Asrama</label><input name="supervisor" placeholder="Nama pembina"></div>
+            <div class="field"><label>Ketua Santri</label><input name="chair" placeholder="Nama ketua"></div>
+            <div class="field"><label>Wakil Ketua</label><input name="vice" placeholder="Nama wakil"></div>
+            <div class="field"><label>Sekretaris</label><input name="secretary" placeholder="Nama sekretaris"></div>
+            <div class="field"><label>Bendahara</label><input name="treasurer" placeholder="Nama bendahara"></div>
+            <div class="field"><label>Koordinator Humas</label><input name="humas" placeholder="Nama koordinator"></div>
+            <div class="field"><label>Koordinator Keperibadatan</label><input name="religion"
+                placeholder="Nama koordinator"></div>
+            <div class="field full"><button class="btn" type="submit">Simpan Struktur Organisasi</button></div>
+          </form>
+          <div id="organizationMsg"></div>
+        </div>
+      </section>
+      <section class="page" id="news">
+        <div class="content">
+          <h2>Pengumuman</h2>
+          <div id="announcementAdminControls">
+            <p class="muted">Administrator dapat menambah, mengedit, dan menghapus pengumuman. Perubahan tidak membuat
+              riwayat.</p>
+            <form id="announcementForm" class="form-grid">
+              <div class="field full"><label>Judul / isi pengumuman</label><textarea name="text" required
+                  placeholder="Tulis pengumuman..."></textarea></div>
+              <div class="field full"><button class="btn" type="submit" id="announcementSubmit">Terbitkan
+                  Pengumuman</button> <button class="btn secondary hidden" type="button" id="announcementCancel">Batal
+                  Edit</button></div>
+            </form>
+            <div id="announcementMsg"></div>
+            <div id="announcementAdminList"></div>
+          </div>
+          <div id="newsList"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js?v=4"></script>
+</body>
+
+</html>
